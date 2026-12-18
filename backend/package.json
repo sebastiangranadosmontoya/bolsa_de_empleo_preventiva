@@ -4,6 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "ejercicio4": "node playground/04-main.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -17,5 +18,8 @@
   "bugs": {
     "url": "https://github.com/sebastiangranadosmontoya/bolsa_de_empleo_preventiva/issues"
   },
-  "homepage": "https://github.com/sebastiangranadosmontoya/bolsa_de_empleo_preventiva#readme"
+  "homepage": "https://github.com/sebastiangranadosmontoya/bolsa_de_empleo_preventiva#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
 }
