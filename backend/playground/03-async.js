@@ -29,6 +29,7 @@ async function main(){
     console.log("Buscando vacantes...");
     try {
         const vacante = await obtenerVacantePorId(id);
+        console.log("Vacante encontrada: ", vacante.titulo);
         const resultado = await obtenerVacantes();
         console.log("Encontradas: ", resultado.length);
     } catch (error) {
